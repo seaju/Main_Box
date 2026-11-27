@@ -9,5 +9,5 @@ def subtract(a, b):
 def multiple(a, b):
 		return a * b
 
-def divide_preium(a, b):
+def divide_new(a, b):
 		return a / b
