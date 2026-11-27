@@ -6,5 +6,8 @@ def add(a, b):
 def subtract(a, b):
 		return a-b
 
-# 수정
-print("hello!")
+def multiple(a, b):
+		return a * b
+
+def divide(a, b):
+		return a / b
